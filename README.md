@@ -1,5 +1,3 @@
----
-
 <img align="right" width="300" src= "https://i.pinimg.com/originals/9d/9b/d1/9d9bd13afce1a798d22ecfd9897730ed.gif">
 
 ### <img src="https://win98icons.alexmeub.com/icons/png/console_prompt-0.png" width="15"> Languages
